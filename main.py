@@ -41,7 +41,11 @@ def write_entry(line: str) -> str:
 
 def main() -> None:
     line = validate(LINE)
-    write_entry(line)
+    path = write_entry(line)
+    # Read back and re-check exactly what the gate will see.
+    written = open(path, encoding="utf-8").read()
+    assert written == line + "\n", "written entry does not match the line"
+    assert 1 <= len(written) <= 160, "written entry outside 1-160 chars"
     print(line)
 
 
