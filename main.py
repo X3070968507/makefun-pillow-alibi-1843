@@ -8,7 +8,7 @@ Writes the line to /output/entry.txt (falling back to ./entry.txt when
 import os
 
 LINE = (
-    "Fine, I made you late. After years of drool and being punched "
+    "Fine, I made you late. After years of drool and getting punched "
     "into shape, I took a hostage this morning: your schedule."
 )
 
